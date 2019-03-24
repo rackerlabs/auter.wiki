@@ -1,4 +1,4 @@
-```sh
+```bash
 $  auter --help
 
 Usage: auter [--enable|--disable|--status] [--prep] [--apply] [--reboot] [--postreboot] [--config=<configfile>] [OPTIONS]
@@ -44,9 +44,10 @@ Options:
 
 The options can also be combined into a single command.
 
-```sh
+```bash
 $ auter --prep
 $ auter --apply
+$ auter --reboot
 //
 $ auter --prep --apply --reboot
 ```
@@ -59,7 +60,7 @@ Adds or removes a lockfile that auter will check the presence of to see whether
 to do anything. This will also remove the pidfile if the process is no longer
 running:
 
-```sh
+```bash
 $ auter --enable
 $ auter --disable
 ```
