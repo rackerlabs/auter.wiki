@@ -68,4 +68,4 @@ POSTREBOOTSCRIPTDIR="/etc/auter/post-reboot.d"
 ```
 
 ##  Package Manager configuration
-Global package manager options should be made in the relevant configuration files for the package manager. The `PACKAGEMANAGEROPTIONS` option in Auter is purely for per `CONFIGSET` package manager settings.
+Global package manager options should be made in the relevant configuration files for the package manager. The `PACKAGEMANAGEROPTIONS` option in Auter is purely for per config set package manager settings.
