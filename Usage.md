@@ -1,4 +1,4 @@
-```bash
+```
 $  auter --help
 
 Usage: auter [--enable|--disable|--status] [--prep] [--apply] [--reboot] [--postreboot] [--config=<configfile>] [OPTIONS]
