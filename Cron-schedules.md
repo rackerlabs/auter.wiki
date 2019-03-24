@@ -70,8 +70,8 @@
 # Irregular scheduling
 ## Running one-off updates via `at`
 ```
-at "1am Feb 17" <<< "/usr/bin/auter --prep"
-at "4am Feb 23" <<< "/usr/bin/auter --apply --reboot"
+$ at "1am Feb 17" <<< "/usr/bin/auter --prep"
+$ at "4am Feb 23" <<< "/usr/bin/auter --apply --reboot"
 ```
 
 ## Running on reboot
