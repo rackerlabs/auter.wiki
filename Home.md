@@ -1,1 +1,1 @@
-Welcome to the auter wiki! Please choose a sub-page from the navigation menu.
+Welcome to the Auter wiki! Please choose a sub-page from the navigation menu.
