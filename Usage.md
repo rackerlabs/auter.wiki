@@ -38,9 +38,9 @@ Options:
   -v, --version Show the version
 ```
 
-# Running manually
+## Running manually
 
-## Prep/Apply
+### Prep/Apply
 
 The options can also be combined into a single command.
 
@@ -53,7 +53,7 @@ $ auter --prep --apply --reboot
 
 By adding `--reboot` to the command, Auter will perform a reboot whether patches are installed or not. Useful if you have pre/post reboot scripts that need to be run.
 
-## Enable/Disable
+### Enable/Disable
 
 Adds or removes a lockfile that auter will check the presence of to see whether
 to do anything. This will also remove the pidfile if the process is no longer
