@@ -2,4 +2,4 @@
   * [Configuration](https://github.com/rackerlabs/auter/wiki/Configuration)
   * [Usage](https://github.com/rackerlabs/auter/wiki/Usage)
   * [Cron schedules](https://github.com/rackerlabs/auter/wiki/Cron-schedules)
-  * [Useful File](https://github.com/rackerlabs/auter/wiki/Useful-files)
+  * [Useful files](https://github.com/rackerlabs/auter/wiki/Useful-files)
