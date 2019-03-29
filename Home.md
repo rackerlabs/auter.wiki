@@ -1,1 +1,1 @@
-Welcome to the auter wiki!
+Welcome to the Auter wiki!
