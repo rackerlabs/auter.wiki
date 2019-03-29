@@ -1,1 +1,0 @@
-Welcome to the Auter wiki! Please choose a sub-page from the navigation menu.
